@@ -1,0 +1,26 @@
+header:
+  license:
+    spdx-id: MIT
+    copyright-owner: Corinvo, LLC. and affiliates
+    content: |
+      Copyright (c) Corinvo, LLC. and affiliates.
+
+      This source code is licensed under the MIT license found in the
+      LICENSE file in the root directory of this source tree.
+
+  paths:
+    - '**/*.ex'
+    - '**/*.exs'
+    - '**/*.erl'
+    - '**/*.hrl'
+
+  paths-ignore:
+    - '**/_build/**'
+    - '**/deps/**'
+    - '**/doc/**'
+    - '**/cover/**'
+    - 'LICENSE'
+    - 'NOTICE'
+
+  comment: on-failure
+  license-location-threshold: 80

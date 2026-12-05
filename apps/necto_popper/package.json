@@ -1,0 +1,17 @@
+{
+  "name": "necto_popper",
+  "version": "0.1.0",
+  "description": "The LiveView hook for Necto Popper.",
+  "license": "MIT",
+  "main": "./priv/static/necto_popper.cjs",
+  "module": "./priv/static/necto_popper.mjs",
+  "exports": {
+    ".": {
+      "import": "./priv/static/necto_popper.mjs",
+      "require": "./priv/static/necto_popper.cjs"
+    }
+  },
+  "files": [
+    "priv/static"
+  ]
+}

@@ -1,0 +1,5 @@
+# @necto/popper 0.6.2 is newer than pnpm's minimum release age allows by
+# default. This file can be deleted once the package is a few days old.
+minimumReleaseAgeExclude:
+  - '@necto/dom@1.15.0'
+  - '@necto/popper@0.6.2'
